@@ -1,0 +1,8 @@
+keras==3.10.0
+mediapipe==0.10.5
+numpy==1.24.0
+opencv_contrib_python==4.12.0.88
+Pillow==12.1.0
+scikit_learn==1.8.0
+tensorflow==2.16.1
+tensorflow_intel==2.16.1
